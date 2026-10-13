@@ -53,6 +53,8 @@
         app-printcraft = artcraftTests.printcraft;
         app-effectcraft = artcraftTests.effectcraft;
         app-designcraft = artcraftTests.designcraft;
+        # RAWmakase upstream binary: tests/apps-rawmakase.nix.
+        app-rawmakase = import ./tests/apps-rawmakase.nix { inherit pkgs; inherit (appTests) guiTest; };
       };
 
       nixosConfigurations.installer = nixpkgs.lib.nixosSystem {
